@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía · SENTINEL</title>
+<meta name="description" content="Qué es SENTINEL, cómo empezar, glosario de términos técnicos y video del proyecto.">
+<meta name="theme-color" content="#0B1020">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<aside class="lateral" id="menu-lateral" aria-label="Menú principal">
+  <a class="marca" href="index.html"><span class="marca-logo"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20 5.5v6.5c0 4.8-3.4 8.3-8 9.5-4.6-1.2-8-4.7-8-9.5V5.5Z"/></svg></span>SENTINEL</a>
+  <nav><ul class="menu">
+    <li><a href="index.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span>Panel</span></a></li><li><a href="equipos.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></svg><span>Equipos</span></a></li><li><a href="diagnostico.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4.5l2.5-7 4.5 14 3-7H22"/></svg><span>Diagnóstico</span></a></li><li><a href="alertas.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2Z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg><span>Alertas</span><span class="contador" aria-label="alertas pendientes">6</span></a></li><li><a href="reportes.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8.5 17v-4M12 17V8M15.5 17v-6"/></svg><span>Reportes</span></a></li><li><a href="agentes.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 2v4M14.5 2v4M9.5 18v4M14.5 18v4M2 9.5h4M2 14.5h4M18 9.5h4M18 14.5h4"/></svg><span>Agentes</span></a></li><li><a href="ajustes.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h2.6M10.4 6H21M3 12h10.6M18.4 12H21M3 18h4.6M12.4 18H21"/><circle cx="8" cy="6" r="2.4"/><circle cx="16" cy="12" r="2.4"/><circle cx="10" cy="18" r="2.4"/></svg><span>Ajustes</span></a></li><li><a href="guia.html" aria-current="page"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5Z"/><path d="M4 21.5A2.5 2.5 0 0 1 6.5 19H20v3H6.5"/></svg><span>Guía</span></a></li>
+  </ul></nav>
+  <a class="boton-video" href="guia.html#video"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.5v7l6-3.5Z" fill="currentColor"/></svg>Video del proyecto</a>
+  <div class="estado-agentes"><span class="indicador"></span><div><strong>7 de 8 agentes</strong><span>en línea</span></div></div>
+</aside>
+<div class="velo"></div>
+<main class="principal" id="contenido">
+  <header class="cabecera">
+    <button class="boton-icono boton-menu" type="button" aria-label="Abrir menú" aria-controls="menu-lateral" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <div><h1>Guía</h1><p class="subtitulo">Todo lo que hay que saber para usar SENTINEL</p></div>
+    <div class="cabecera-acciones">
+      <a class="boton-icono" href="alertas.html" aria-label="Ver alertas pendientes"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.5h12l-1.6-2.4V10a4.4 4.4 0 0 0-8.8 0v4.1Z"/><path d="M10 20h4"/></svg><span class="punto"></span></a>
+      <a class="avatar" href="ajustes.html" aria-label="Perfil y ajustes">AR</a>
+    </div>
+  </header>
+
+  <section class="tarjeta" id="video">
+    <div class="texto ancho">
+      <h2>Video del proyecto</h2>
+      <p>En este video explicamos cómo pasamos el prototipo de Figma a código, qué herramientas usamos y por qué cada pantalla tiene la forma que tiene.</p>
+    </div>
+    <div class="video"><!-- VIDEO: borre este div y pegue aquí el código de inserción (iframe) de YouTube -->
+      <div class="pendiente"><p>Aquí va el video de la demostración.<br>Mientras se publica, este espacio queda reservado.</p></div></div>
+    
+  </section>
+
+  <section class="rejilla r-2 separado">
+    <article class="tarjeta texto">
+      <h2>¿Qué es SENTINEL?</h2>
+      <p>SENTINEL es una aplicación de monitoreo preventivo. Un programa pequeño, el agente, se instala en cada computador, servidor o celular y envía mediciones de CPU, temperatura, memoria RAM, disco y batería.</p>
+      <p>Este panel web recibe esas mediciones y las convierte en un puntaje de salud de 0 a 100. La idea es enterarse de un problema antes de que el equipo falle, no después.</p>
+      <p class="destacado">Está pensada para personas que cuidan varios equipos sin ser expertas en hardware, como el encargado de soporte de una empresa pequeña o quien administra los equipos de su casa.</p>
+    </article>
+    <article class="tarjeta texto">
+      <h2>Cómo empezar</h2>
+      <ol>
+        <li>Abra la pantalla <a href="agentes.html">Agentes</a> y descargue el agente para el sistema del equipo.</li>
+        <li>Instale el agente. Pesa menos de 15 MB y no pide reiniciar.</li>
+        <li>Copie el código de vinculación que aparece en Agentes y escríbalo en el agente.</li>
+        <li>Espere la primera lectura, que llega en menos de un minuto.</li>
+        <li>Revise el equipo en el <a href="index.html">Panel</a> y ajuste los umbrales en <a href="ajustes.html">Ajustes</a> si lo necesita.</li>
+      </ol>
+    </article>
+  </section>
+
+  <section class="rejilla r-2 separado">
+    <article class="tarjeta texto">
+      <h2>Qué mide el agente</h2>
+      <ul>
+        <li><strong>CPU:</strong> porcentaje de uso del procesador cada minuto.</li>
+        <li><strong>Temperatura:</strong> grados del procesador, comparados con el umbral.</li>
+        <li><strong>Memoria RAM:</strong> cuánta memoria está ocupada.</li>
+        <li><strong>Disco:</strong> espacio ocupado y estado de los sectores según S.M.A.R.T.</li>
+        <li><strong>Batería:</strong> capacidad que conserva y ciclos de carga, solo en portátiles y celulares.</li>
+      </ul>
+    </article>
+    <article class="tarjeta texto">
+      <h2>Cómo leer los colores</h2>
+      <div class="tabla-caja"><table>
+        <thead><tr><th scope="col">Color</th><th scope="col">Puntaje</th><th scope="col">Qué hacer</th></tr></thead>
+        <tbody>
+          <tr><td class="celda-ok">Verde</td><td>70 a 100</td><td>Nada. El equipo está sano.</td></tr>
+          <tr><td class="celda-warn">Ámbar</td><td>50 a 69</td><td>Revisar esta semana.</td></tr>
+          <tr><td class="celda-crit">Rojo</td><td>0 a 49</td><td>Actuar hoy y hacer copia de seguridad.</td></tr>
+          <tr><td class="celda-sec">Gris</td><td>Sin dato</td><td>El agente no se conecta.</td></tr>
+        </tbody>
+      </table></div>
+      <p class="nota-tabla">El color siempre va acompañado de un número o una palabra, para que se entienda también sin distinguir colores.</p>
+    </article>
+  </section>
+
+  <section class="tarjeta separado texto ancho" id="glosario">
+    <h2>Glosario</h2>
+    <dl class="glosario">
+      <dt>Agente</dt><dd>Programa que se instala en el equipo y envía sus mediciones al panel. Es el mismo principio de la <a href="https://es.wikipedia.org/wiki/Telemetr%C3%ADa" target="_blank" rel="noopener">telemetría</a>.</dd>
+      <dt>CPU</dt><dd>El procesador, la parte del equipo que ejecuta las instrucciones. Más información en <a href="https://es.wikipedia.org/wiki/Unidad_central_de_procesamiento" target="_blank" rel="noopener">Wikipedia: unidad central de procesamiento</a>.</dd>
+      <dt>Memoria RAM</dt><dd>Memoria de trabajo donde se cargan los programas abiertos. Cuando se llena, el equipo se pone lento. Ver <a href="https://es.wikipedia.org/wiki/Memoria_de_acceso_aleatorio" target="_blank" rel="noopener">memoria de acceso aleatorio</a>.</dd>
+      <dt>S.M.A.R.T.</dt><dd>Sistema de autodiagnóstico que traen los discos duros y SSD. Reporta errores, horas de uso y sectores dañados. Ver <a href="https://es.wikipedia.org/wiki/S.M.A.R.T." target="_blank" rel="noopener">S.M.A.R.T. en Wikipedia</a>.</dd>
+      <dt>Sector dañado</dt><dd>Parte del disco que ya no guarda datos de forma confiable. Si su número crece, el disco está por fallar. Ver <a href="https://en.wikipedia.org/wiki/Bad_sector" target="_blank" rel="noopener">bad sector (en inglés)</a>.</dd>
+      <dt>Ciclo de carga</dt><dd>Una descarga y recarga completa de la batería. Las baterías de litio pierden capacidad con los ciclos. Ver <a href="https://es.wikipedia.org/wiki/Bater%C3%ADa_de_ion_de_litio" target="_blank" rel="noopener">batería de ion de litio</a>.</dd>
+      <dt>Umbral</dt><dd>Valor límite que se configura en <a href="ajustes.html">Ajustes</a>. Si una medición lo pasa, SENTINEL crea una alerta.</dd>
+    </dl>
+  </section>
+
+  <section class="tarjeta separado texto ancho">
+    <h2>Del prototipo al código</h2>
+    <p>Este sitio parte del wireframe que hicimos en Figma para la actividad 2. Conservamos la barra lateral, los colores y la tipografía, y agregamos esta guía, las tablas y el glosario para explicar los términos técnicos.</p>
+    <div class="rejilla r-3 figuras">
+      <figure><img src="img/prototipo-panel.jpg" alt="Wireframe de la pantalla Panel hecho en Figma" width="1200" height="750"><figcaption>Figura 1. Panel en el prototipo de Figma.</figcaption></figure>
+      <figure><img src="img/prototipo-diagnostico.jpg" alt="Wireframe de la pantalla Diagnóstico hecho en Figma" width="1200" height="750"><figcaption>Figura 2. Diagnóstico en el prototipo de Figma.</figcaption></figure>
+      <figure><img src="img/prototipo-alertas.jpg" alt="Wireframe de la pantalla Alertas hecho en Figma" width="1200" height="750"><figcaption>Figura 3. Alertas en el prototipo de Figma.</figcaption></figure>
+    </div>
+    <h3>Herramientas que usamos</h3>
+    <div class="tabla-caja"><table>
+      <thead><tr><th scope="col">Herramienta</th><th scope="col">Para qué la usamos</th></tr></thead>
+      <tbody>
+        <tr><td>Figma</td><td>Diseñar el wireframe de las 7 pantallas y probar la navegación.</td></tr>
+        <tr><td>HTML5</td><td>Estructura de cada página con etiquetas semánticas: header, nav, main, section, article y footer.</td></tr>
+        <tr><td>CSS3</td><td>Colores, tipografía, tarjetas y diseño responsivo con Grid, Flexbox y media queries.</td></tr>
+        <tr><td>JavaScript</td><td>Filtros de equipos, alertas, código de vinculación, ajustes y tema claro u oscuro.</td></tr>
+        <tr><td>Visual Studio Code</td><td>Editar el código y revisar el sitio con la extensión Live Server.</td></tr>
+        <tr><td>GitHub Pages</td><td>Publicar el sitio gratis con una dirección pública.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <footer class="pie">
+    <p>SENTINEL · Monitoreo preventivo de hardware · Prototipo funcional para Diseño de aplicaciones web, Corporación Universitaria Iberoamericana, 2026.</p>
+    <p>Alejandro Esteban Ramírez Méndez y Sol Stheffanny Ramírez Arias. Los datos que se muestran son de demostración.</p>
+  </footer>
+</main>
+<div class="aviso" id="aviso" role="status" aria-live="polite"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span></span></div>
+<script src="js/app.js"></script>
+</body>
+</html>

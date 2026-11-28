@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ajustes · SENTINEL</title>
+<meta name="description" content="Preferencias de notificaciones, apariencia, umbrales de alerta y usuarios.">
+<meta name="theme-color" content="#0B1020">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<aside class="lateral" id="menu-lateral" aria-label="Menú principal">
+  <a class="marca" href="index.html"><span class="marca-logo"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20 5.5v6.5c0 4.8-3.4 8.3-8 9.5-4.6-1.2-8-4.7-8-9.5V5.5Z"/></svg></span>SENTINEL</a>
+  <nav><ul class="menu">
+    <li><a href="index.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span>Panel</span></a></li><li><a href="equipos.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></svg><span>Equipos</span></a></li><li><a href="diagnostico.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4.5l2.5-7 4.5 14 3-7H22"/></svg><span>Diagnóstico</span></a></li><li><a href="alertas.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2Z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg><span>Alertas</span><span class="contador" aria-label="alertas pendientes">6</span></a></li><li><a href="reportes.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8.5 17v-4M12 17V8M15.5 17v-6"/></svg><span>Reportes</span></a></li><li><a href="agentes.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 2v4M14.5 2v4M9.5 18v4M14.5 18v4M2 9.5h4M2 14.5h4M18 9.5h4M18 14.5h4"/></svg><span>Agentes</span></a></li><li><a href="ajustes.html" aria-current="page"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h2.6M10.4 6H21M3 12h10.6M18.4 12H21M3 18h4.6M12.4 18H21"/><circle cx="8" cy="6" r="2.4"/><circle cx="16" cy="12" r="2.4"/><circle cx="10" cy="18" r="2.4"/></svg><span>Ajustes</span></a></li><li><a href="guia.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5Z"/><path d="M4 21.5A2.5 2.5 0 0 1 6.5 19H20v3H6.5"/></svg><span>Guía</span></a></li>
+  </ul></nav>
+  <a class="boton-video" href="guia.html#video"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.5v7l6-3.5Z" fill="currentColor"/></svg>Video del proyecto</a>
+  <div class="estado-agentes"><span class="indicador"></span><div><strong>7 de 8 agentes</strong><span>en línea</span></div></div>
+</aside>
+<div class="velo"></div>
+<main class="principal" id="contenido">
+  <header class="cabecera">
+    <button class="boton-icono boton-menu" type="button" aria-label="Abrir menú" aria-controls="menu-lateral" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <div><h1>Ajustes</h1><p class="subtitulo">Notificaciones, apariencia y umbrales de alerta</p></div>
+    <div class="cabecera-acciones">
+      <a class="boton-icono" href="alertas.html" aria-label="Ver alertas pendientes"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.5h12l-1.6-2.4V10a4.4 4.4 0 0 0-8.8 0v4.1Z"/><path d="M10 20h4"/></svg><span class="punto"></span></a>
+      <a class="avatar" href="ajustes.html" aria-label="Perfil y ajustes">AR</a>
+    </div>
+  </header>
+
+  <form id="form-ajustes" class="rejilla r-2">
+    <div class="rejilla">
+      <section class="tarjeta perfil">
+        <span class="avatar grande">AR</span>
+        <div><h2>Administrador</h2><p>admin@sentinel.app</p></div>
+      </section>
+      <section class="tarjeta">
+        <h2>Notificaciones</h2>
+        <div class="ajuste"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.5h12l-1.6-2.4V10a4.4 4.4 0 0 0-8.8 0v4.1Z"/><path d="M10 20h4"/></svg><label for="n-correo">Avisos por correo</label><span class="interruptor"><input type="checkbox" id="n-correo" name="n-correo" checked><span></span></span></div>
+        <div class="ajuste"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18.5h4"/></svg><label for="n-movil">Avisos en la aplicación móvil</label><span class="interruptor"><input type="checkbox" id="n-movil" name="n-movil" checked><span></span></span></div>
+        <div class="ajuste"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2Z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg><label for="n-criticas">Solo alertas críticas</label><span class="interruptor"><input type="checkbox" id="n-criticas" name="n-criticas"><span></span></span></div>
+        <div class="ajuste"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.5v7l6-3.5Z" fill="currentColor"/></svg><label for="sonido">Sonidos de la interfaz</label><span class="interruptor"><input type="checkbox" id="sonido" name="sonido" checked><span></span></span></div>
+      </section>
+      <section class="tarjeta">
+        <h2>Apariencia</h2>
+        <div class="temas"><div class="tema"><input type="radio" name="tema" id="tema-oscuro" value="oscuro" checked><label for="tema-oscuro"><span class="muestra muestra-oscuro"><i></i></span>Oscuro</label></div><div class="tema"><input type="radio" name="tema" id="tema-claro" value="claro" ><label for="tema-claro"><span class="muestra muestra-claro"><i></i></span>Claro</label></div><div class="tema"><input type="radio" name="tema" id="tema-automatico" value="automatico" ><label for="tema-automatico"><span class="muestra muestra-auto"><i></i></span>Automático</label></div></div>
+      </section>
+    </div>
+    <div class="rejilla arriba">
+      <section class="tarjeta">
+        <h2>Umbrales de alerta</h2>
+        <p class="texto-ayuda">Cuando un valor pasa el umbral, SENTINEL crea una alerta.</p>
+        <div class="umbral c-acc"><div><label for="u-cpu">CPU</label><output id="u-cpu-valor" for="u-cpu">85 %</output></div><input type="range" id="u-cpu" name="u-cpu" min="50" max="100" value="85" data-unidad=" %"></div><div class="umbral c-warn"><div><label for="u-temp">Temperatura</label><output id="u-temp-valor" for="u-temp">75 °C</output></div><input type="range" id="u-temp" name="u-temp" min="50" max="100" value="75" data-unidad=" °C"></div><div class="umbral c-acc2"><div><label for="u-ram">RAM</label><output id="u-ram-valor" for="u-ram">90 %</output></div><input type="range" id="u-ram" name="u-ram" min="50" max="100" value="90" data-unidad=" %"></div><div class="umbral c-crit"><div><label for="u-disco">Disco</label><output id="u-disco-valor" for="u-disco">85 %</output></div><input type="range" id="u-disco" name="u-disco" min="50" max="100" value="85" data-unidad=" %"></div>
+      </section>
+      <section class="tarjeta">
+        <h2>Usuarios con acceso</h2>
+        <div class="usuarios"><span class="c-acc">AR</span><span class="c-acc2">SR</span><span class="c-ok">JM</span><span class="c-warn">LP</span></div>
+        <p class="nota">4 personas pueden ver este panel.</p>
+      </section>
+      <section class="tarjeta acciones-form">
+        <button class="boton" type="submit">Guardar cambios</button>
+        <button class="boton peligro" type="button" id="cerrar-sesion">Cerrar sesión</button>
+      </section>
+    </div>
+  </form>
+<details class="info"><summary>¿Qué estoy viendo en esta pantalla?</summary><p>Los interruptores activan o apagan los avisos y los deslizadores fijan el valor a partir del cual se crea una alerta, así nadie tiene que escribir un número a mano. El tema claro se aplica en todas las páginas. Al guardar, las preferencias quedan en el almacenamiento local de este navegador. "Cerrar sesión" es el único botón rojo porque es la única acción que saca al usuario del panel.</p></details>
+  <footer class="pie">
+    <p>SENTINEL · Monitoreo preventivo de hardware · Prototipo funcional para Diseño de aplicaciones web, Corporación Universitaria Iberoamericana, 2026.</p>
+    <p>Alejandro Esteban Ramírez Méndez y Sol Stheffanny Ramírez Arias. Los datos que se muestran son de demostración.</p>
+  </footer>
+</main>
+<div class="aviso" id="aviso" role="status" aria-live="polite"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span></span></div>
+<script src="js/app.js"></script>
+</body>
+</html>

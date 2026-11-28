@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentes · SENTINEL</title>
+<meta name="description" content="Descarga del agente de SENTINEL, código de vinculación y agentes conectados.">
+<meta name="theme-color" content="#0B1020">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<aside class="lateral" id="menu-lateral" aria-label="Menú principal">
+  <a class="marca" href="index.html"><span class="marca-logo"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20 5.5v6.5c0 4.8-3.4 8.3-8 9.5-4.6-1.2-8-4.7-8-9.5V5.5Z"/></svg></span>SENTINEL</a>
+  <nav><ul class="menu">
+    <li><a href="index.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span>Panel</span></a></li><li><a href="equipos.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></svg><span>Equipos</span></a></li><li><a href="diagnostico.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4.5l2.5-7 4.5 14 3-7H22"/></svg><span>Diagnóstico</span></a></li><li><a href="alertas.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2Z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg><span>Alertas</span><span class="contador" aria-label="alertas pendientes">6</span></a></li><li><a href="reportes.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8.5 17v-4M12 17V8M15.5 17v-6"/></svg><span>Reportes</span></a></li><li><a href="agentes.html" aria-current="page"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 2v4M14.5 2v4M9.5 18v4M14.5 18v4M2 9.5h4M2 14.5h4M18 9.5h4M18 14.5h4"/></svg><span>Agentes</span></a></li><li><a href="ajustes.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h2.6M10.4 6H21M3 12h10.6M18.4 12H21M3 18h4.6M12.4 18H21"/><circle cx="8" cy="6" r="2.4"/><circle cx="16" cy="12" r="2.4"/><circle cx="10" cy="18" r="2.4"/></svg><span>Ajustes</span></a></li><li><a href="guia.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5Z"/><path d="M4 21.5A2.5 2.5 0 0 1 6.5 19H20v3H6.5"/></svg><span>Guía</span></a></li>
+  </ul></nav>
+  <a class="boton-video" href="guia.html#video"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.5v7l6-3.5Z" fill="currentColor"/></svg>Video del proyecto</a>
+  <div class="estado-agentes"><span class="indicador"></span><div><strong>7 de 8 agentes</strong><span>en línea</span></div></div>
+</aside>
+<div class="velo"></div>
+<main class="principal" id="contenido">
+  <header class="cabecera">
+    <button class="boton-icono boton-menu" type="button" aria-label="Abrir menú" aria-controls="menu-lateral" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <div><h1>Agentes</h1><p class="subtitulo">Instale el agente y vincúlelo con un código</p></div>
+    <div class="cabecera-acciones">
+      <a class="boton-icono" href="alertas.html" aria-label="Ver alertas pendientes"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.5h12l-1.6-2.4V10a4.4 4.4 0 0 0-8.8 0v4.1Z"/><path d="M10 20h4"/></svg><span class="punto"></span></a>
+      <a class="avatar" href="ajustes.html" aria-label="Perfil y ajustes">AR</a>
+    </div>
+  </header>
+
+  <section class="rejilla r-3" aria-label="Descargas"><div class="tarjeta descarga"><span class="ico-caja c-acc"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="3" y="13" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="13" width="8" height="8" rx="1" fill="currentColor"/></svg></span><div><h3>Windows</h3><p>Windows 10 u 11 · 12 MB</p></div>
+    <button class="boton" type="button" data-descarga="Windows"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10.5l5 5 5-5M4 20.5h16"/></svg>Descargar agente</button></div><div class="tarjeta descarga"><span class="ico-caja c-warn"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><path d="m7 9 3.5 3L7 15M12.5 15H17"/></svg></span><div><h3>Linux</h3><p>Ubuntu, Debian o Fedora · 9 MB</p></div>
+    <button class="boton secundario" type="button" data-descarga="Linux"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10.5l5 5 5-5M4 20.5h16"/></svg>Descargar agente</button></div><div class="tarjeta descarga"><span class="ico-caja c-ok"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18.5h4"/></svg></span><div><h3>Android</h3><p>Android 10 o superior · 7 MB</p></div>
+    <button class="boton secundario" type="button" data-descarga="Android"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10.5l5 5 5-5M4 20.5h16"/></svg>Descargar agente</button></div></section>
+  <section class="rejilla r-agentes separado">
+    <div class="tarjeta centrado">
+      <h2>Código de vinculación</h2>
+      <p class="texto-ayuda">Escriba este código en el agente recién instalado para unirlo a su cuenta.</p>
+      <div class="codigo" id="codigo" aria-live="polite">SNT-4827</div>
+      <div class="anillo" style="--tam:96px"><svg viewBox="0 0 96 96" aria-hidden="true"><defs><linearGradient id="g18" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#6366F1"/></linearGradient></defs><circle class="pista" cx="48.0" cy="48.0" r="44.0" stroke-width="8"/><circle class="valor" id="anillo-reloj" cx="48.0" cy="48.0" r="44.0" stroke-width="8" stroke="url(#g18)" stroke-dasharray="276.5" stroke-dashoffset="0.0" style="--c:276.5" transform="rotate(-90 48.0 48.0)"/></svg><div class="centro"><b id='reloj' class='s'>10:00</b></div></div>
+      <p class="nota">Tiempo antes de que el código venza</p>
+      <button class="boton bloque" id="copiar" type="button">Copiar código</button>
+      <button class="boton secundario bloque" id="generar" type="button">Generar otro código</button>
+    </div>
+    <div class="tarjeta">
+      <h2>Agentes conectados</h2>
+      <div class="tabla-caja"><table>
+        <thead><tr><th scope="col">Equipo</th><th scope="col">Versión</th><th scope="col">Conexión</th><th scope="col">Actualización</th></tr></thead>
+        <tbody><tr><td>Portátil Lenovo</td><td class="mono">1.4.2</td><td class="celda-ok">En línea</td><td class="celda-ok">Al día</td></tr><tr><td>PC Escritorio</td><td class="mono">1.4.2</td><td class="celda-ok">En línea</td><td class="celda-ok">Al día</td></tr><tr><td>Servidor NAS</td><td class="mono">1.3.9</td><td class="celda-ok">En línea</td><td class="celda-warn">Actualizar a 1.4.2</td></tr><tr><td>Portátil HP</td><td class="mono">1.4.2</td><td class="celda-ok">En línea</td><td class="celda-ok">Al día</td></tr><tr><td>Móvil Android</td><td class="mono">1.4.2</td><td class="celda-ok">En línea</td><td class="celda-ok">Al día</td></tr><tr><td>PC Recepción</td><td class="mono">1.4.2</td><td class="celda-ok">En línea</td><td class="celda-ok">Al día</td></tr><tr><td>Servidor Web</td><td class="mono">1.4.2</td><td class="celda-ok">En línea</td><td class="celda-ok">Al día</td></tr><tr><td>Tableta</td><td class="mono">1.4.0</td><td class="celda-sec">Sin conexión</td><td class="celda-sec">Revisar</td></tr></tbody>
+      </table></div>
+      <div class="consola" role="log" aria-label="Registro de eventos de los agentes">
+        <div class="puntos"><i style="background:#EF4444"></i><i style="background:#F59E0B"></i><i style="background:#22C55E"></i></div>
+        <p><time>10:42:07</time><b class="n-ok">OK</b>Portátil Lenovo envió telemetría</p>
+        <p><time>10:42:05</time><b class="n-warn">WARN</b>PC Escritorio: temperatura de 78 °C</p>
+        <p><time>10:41:58</time><b class="n-ok">OK</b>Servidor NAS envió telemetría</p>
+        <p><time>10:41:30</time><b class="n-err">ERR</b>Portátil Lenovo: disco al 88 %</p>
+        <p><time>10:40:12</time><b class="n-info">INFO</b>Tableta sin conexión desde ayer</p>
+        <p><time>10:39:47</time><b class="n-ok">OK</b>PC Recepción envió telemetría</p>
+      </div>
+    </div>
+  </section>
+<details class="info"><summary>¿Qué estoy viendo en esta pantalla?</summary><p>El <a href="guia.html#glosario">agente</a> es el programa que se instala en cada equipo y envía las mediciones a este panel. Para agregar un equipo se descarga el agente, se instala y se escribe el código de vinculación, que cambia cada 10 minutos por seguridad. El registro de abajo imita la consola donde se ven los mensajes que llegan de los agentes.</p></details>
+  <footer class="pie">
+    <p>SENTINEL · Monitoreo preventivo de hardware · Prototipo funcional para Diseño de aplicaciones web, Corporación Universitaria Iberoamericana, 2026.</p>
+    <p>Alejandro Esteban Ramírez Méndez y Sol Stheffanny Ramírez Arias. Los datos que se muestran son de demostración.</p>
+  </footer>
+</main>
+<div class="aviso" id="aviso" role="status" aria-live="polite"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span></span></div>
+<script src="js/app.js"></script>
+</body>
+</html>

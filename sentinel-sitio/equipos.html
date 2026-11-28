@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Equipos · SENTINEL</title>
+<meta name="description" content="Lista de equipos vigilados con su puntaje de salud.">
+<meta name="theme-color" content="#0B1020">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<aside class="lateral" id="menu-lateral" aria-label="Menú principal">
+  <a class="marca" href="index.html"><span class="marca-logo"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20 5.5v6.5c0 4.8-3.4 8.3-8 9.5-4.6-1.2-8-4.7-8-9.5V5.5Z"/></svg></span>SENTINEL</a>
+  <nav><ul class="menu">
+    <li><a href="index.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span>Panel</span></a></li><li><a href="equipos.html" aria-current="page"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></svg><span>Equipos</span></a></li><li><a href="diagnostico.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4.5l2.5-7 4.5 14 3-7H22"/></svg><span>Diagnóstico</span></a></li><li><a href="alertas.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2Z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg><span>Alertas</span><span class="contador" aria-label="alertas pendientes">6</span></a></li><li><a href="reportes.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8.5 17v-4M12 17V8M15.5 17v-6"/></svg><span>Reportes</span></a></li><li><a href="agentes.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 2v4M14.5 2v4M9.5 18v4M14.5 18v4M2 9.5h4M2 14.5h4M18 9.5h4M18 14.5h4"/></svg><span>Agentes</span></a></li><li><a href="ajustes.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h2.6M10.4 6H21M3 12h10.6M18.4 12H21M3 18h4.6M12.4 18H21"/><circle cx="8" cy="6" r="2.4"/><circle cx="16" cy="12" r="2.4"/><circle cx="10" cy="18" r="2.4"/></svg><span>Ajustes</span></a></li><li><a href="guia.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5Z"/><path d="M4 21.5A2.5 2.5 0 0 1 6.5 19H20v3H6.5"/></svg><span>Guía</span></a></li>
+  </ul></nav>
+  <a class="boton-video" href="guia.html#video"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.5v7l6-3.5Z" fill="currentColor"/></svg>Video del proyecto</a>
+  <div class="estado-agentes"><span class="indicador"></span><div><strong>7 de 8 agentes</strong><span>en línea</span></div></div>
+</aside>
+<div class="velo"></div>
+<main class="principal" id="contenido">
+  <header class="cabecera">
+    <button class="boton-icono boton-menu" type="button" aria-label="Abrir menú" aria-controls="menu-lateral" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <div><h1>Equipos</h1><p class="subtitulo">Todos los equipos que tienen el agente instalado</p></div>
+    <div class="cabecera-acciones">
+      <a class="boton-icono" href="alertas.html" aria-label="Ver alertas pendientes"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.5h12l-1.6-2.4V10a4.4 4.4 0 0 0-8.8 0v4.1Z"/><path d="M10 20h4"/></svg><span class="punto"></span></a>
+      <a class="avatar" href="ajustes.html" aria-label="Perfil y ajustes">AR</a>
+    </div>
+  </header>
+
+  <div class="barra-herramientas">
+    <label class="buscador"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="sr-only">Buscar equipo</span><input id="buscar-equipo" type="search" placeholder="Buscar equipo por nombre" autocomplete="off"></label>
+    <div class="chips" role="group" aria-label="Filtrar equipos">
+      <button class="chip" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+      <button class="chip" type="button" data-filtro="riesgo" aria-pressed="false">En riesgo</button>
+      <button class="chip" type="button" data-filtro="windows" aria-pressed="false">Windows</button>
+      <button class="chip" type="button" data-filtro="linux" aria-pressed="false">Linux</button>
+      <button class="chip" type="button" data-filtro="android" aria-pressed="false">Android</button>
+    </div>
+    <a class="boton" href="agentes.html">+ Agregar equipo</a>
+  </div>
+  <p class="nota-filtro">Mostrando <span id="resultado-filtro">8 equipos</span>. Toque una tarjeta para ver su diagnóstico.</p>
+  <section class="rejilla r-4 r-equipos" aria-label="Tarjetas de equipos">
+    <a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="Portátil Lenovo" data-estado="critico" data-plataforma="windows">
+      <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="3" y="13" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="13" width="8" height="8" rx="1" fill="currentColor"/></svg></span><span class="luz" style="color:var(--crit)" title="Riesgo urgente"></span>
+      <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--crit)" stroke-dasharray="345.6" stroke-dashoffset="203.9" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>41</b></div></div>
+      <h3>Portátil Lenovo</h3><p>Windows 11</p>
+      <div class="uso"><div><span>CPU <b>34 %</b></span><div class="barra"><i style="width:34%;background:var(--acc)"></i></div></div>
+      <div><span>RAM <b>61 %</b></span><div class="barra"><i style="width:61%;background:var(--acc2)"></i></div></div></div>
+    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="PC Escritorio" data-estado="advertencia" data-plataforma="windows">
+      <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="3" y="13" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="13" width="8" height="8" rx="1" fill="currentColor"/></svg></span><span class="luz" style="color:var(--warn)" title="En riesgo"></span>
+      <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--warn)" stroke-dasharray="345.6" stroke-dashoffset="127.9" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>63</b></div></div>
+      <h3>PC Escritorio</h3><p>Windows 10</p>
+      <div class="uso"><div><span>CPU <b>72 %</b></span><div class="barra"><i style="width:72%;background:var(--acc)"></i></div></div>
+      <div><span>RAM <b>58 %</b></span><div class="barra"><i style="width:58%;background:var(--acc2)"></i></div></div></div>
+    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="Servidor NAS" data-estado="advertencia" data-plataforma="linux">
+      <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><path d="m7 9 3.5 3L7 15M12.5 15H17"/></svg></span><span class="luz" style="color:var(--warn)" title="En riesgo"></span>
+      <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--warn)" stroke-dasharray="345.6" stroke-dashoffset="110.6" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>68</b></div></div>
+      <h3>Servidor NAS</h3><p>Ubuntu Server 24.04</p>
+      <div class="uso"><div><span>CPU <b>45 %</b></span><div class="barra"><i style="width:45%;background:var(--acc)"></i></div></div>
+      <div><span>RAM <b>91 %</b></span><div class="barra"><i style="width:91%;background:var(--acc2)"></i></div></div></div>
+    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="Portátil HP" data-estado="normal" data-plataforma="windows">
+      <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="3" y="13" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="13" width="8" height="8" rx="1" fill="currentColor"/></svg></span><span class="luz" style="color:var(--ok)" title="Sin riesgo"></span>
+      <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--ok)" stroke-dasharray="345.6" stroke-dashoffset="20.7" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>94</b></div></div>
+      <h3>Portátil HP</h3><p>Windows 11</p>
+      <div class="uso"><div><span>CPU <b>18 %</b></span><div class="barra"><i style="width:18%;background:var(--acc)"></i></div></div>
+      <div><span>RAM <b>40 %</b></span><div class="barra"><i style="width:40%;background:var(--acc2)"></i></div></div></div>
+    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="Móvil Android" data-estado="normal" data-plataforma="android">
+      <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18.5h4"/></svg></span><span class="luz" style="color:var(--ok)" title="Sin riesgo"></span>
+      <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--ok)" stroke-dasharray="345.6" stroke-dashoffset="10.4" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>97</b></div></div>
+      <h3>Móvil Android</h3><p>Android 14</p>
+      <div class="uso"><div><span>CPU <b>12 %</b></span><div class="barra"><i style="width:12%;background:var(--acc)"></i></div></div>
+      <div><span>RAM <b>35 %</b></span><div class="barra"><i style="width:35%;background:var(--acc2)"></i></div></div></div>
+    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="PC Recepción" data-estado="normal" data-plataforma="windows">
+      <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="3" y="13" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="13" width="8" height="8" rx="1" fill="currentColor"/></svg></span><span class="luz" style="color:var(--ok)" title="Sin riesgo"></span>
+      <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--ok)" stroke-dasharray="345.6" stroke-dashoffset="34.6" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>90</b></div></div>
+      <h3>PC Recepción</h3><p>Windows 11</p>
+      <div class="uso"><div><span>CPU <b>25 %</b></span><div class="barra"><i style="width:25%;background:var(--acc)"></i></div></div>
+      <div><span>RAM <b>48 %</b></span><div class="barra"><i style="width:48%;background:var(--acc2)"></i></div></div></div>
+    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="Servidor Web" data-estado="normal" data-plataforma="linux">
+      <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><path d="m7 9 3.5 3L7 15M12.5 15H17"/></svg></span><span class="luz" style="color:var(--ok)" title="Sin riesgo"></span>
+      <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--ok)" stroke-dasharray="345.6" stroke-dashoffset="41.5" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>88</b></div></div>
+      <h3>Servidor Web</h3><p>Debian 12</p>
+      <div class="uso"><div><span>CPU <b>38 %</b></span><div class="barra"><i style="width:38%;background:var(--acc)"></i></div></div>
+      <div><span>RAM <b>52 %</b></span><div class="barra"><i style="width:52%;background:var(--acc2)"></i></div></div></div>
+    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="Tableta" data-estado="normal" data-plataforma="android">
+      <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18.5h4"/></svg></span><span class="luz" style="color:var(--ok)" title="Sin riesgo"></span>
+      <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--ok)" stroke-dasharray="345.6" stroke-dashoffset="17.3" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>95</b></div></div>
+      <h3>Tableta</h3><p>Android 13 · sin conexión</p>
+      <div class="uso"><div><span>CPU <b>9 %</b></span><div class="barra"><i style="width:9%;background:var(--acc)"></i></div></div>
+      <div><span>RAM <b>30 %</b></span><div class="barra"><i style="width:30%;background:var(--acc2)"></i></div></div></div>
+    </a>
+  </section>
+  <section class="tarjeta separado">
+    <h2>Tabla comparativa de equipos</h2>
+    <div class="tabla-caja"><table>
+      <caption>Última lectura de cada agente. El color de la columna Estado sigue la misma escala de las tarjetas.</caption>
+      <thead><tr><th scope="col">Equipo</th><th scope="col">Sistema</th><th scope="col" class="num">CPU</th><th scope="col" class="num">RAM</th><th scope="col" class="num">Disco</th><th scope="col" class="num">Temp.</th><th scope="col">Estado (puntaje)</th></tr></thead>
+      <tbody><tr data-equipo data-nombre="Portátil Lenovo" data-estado="critico" data-plataforma="windows"><td>Portátil Lenovo</td><td>Windows 11</td><td class="num">34 %</td><td class="num">61 %</td><td class="num">88 %</td><td class="num">78 °C</td><td class="celda-crit">Riesgo urgente (41)</td></tr><tr data-equipo data-nombre="PC Escritorio" data-estado="advertencia" data-plataforma="windows"><td>PC Escritorio</td><td>Windows 10</td><td class="num">72 %</td><td class="num">58 %</td><td class="num">54 %</td><td class="num">78 °C</td><td class="celda-warn">En riesgo (63)</td></tr><tr data-equipo data-nombre="Servidor NAS" data-estado="advertencia" data-plataforma="linux"><td>Servidor NAS</td><td>Ubuntu Server 24.04</td><td class="num">45 %</td><td class="num">91 %</td><td class="num">70 %</td><td class="num">61 °C</td><td class="celda-warn">En riesgo (68)</td></tr><tr data-equipo data-nombre="Portátil HP" data-estado="normal" data-plataforma="windows"><td>Portátil HP</td><td>Windows 11</td><td class="num">18 %</td><td class="num">40 %</td><td class="num">45 %</td><td class="num">52 °C</td><td class="celda-ok">Sin riesgo (94)</td></tr><tr data-equipo data-nombre="Móvil Android" data-estado="normal" data-plataforma="android"><td>Móvil Android</td><td>Android 14</td><td class="num">12 %</td><td class="num">35 %</td><td class="num">40 %</td><td class="num">38 °C</td><td class="celda-ok">Sin riesgo (97)</td></tr><tr data-equipo data-nombre="PC Recepción" data-estado="normal" data-plataforma="windows"><td>PC Recepción</td><td>Windows 11</td><td class="num">25 %</td><td class="num">48 %</td><td class="num">50 %</td><td class="num">55 °C</td><td class="celda-ok">Sin riesgo (90)</td></tr><tr data-equipo data-nombre="Servidor Web" data-estado="normal" data-plataforma="linux"><td>Servidor Web</td><td>Debian 12</td><td class="num">38 %</td><td class="num">52 %</td><td class="num">62 %</td><td class="num">58 °C</td><td class="celda-ok">Sin riesgo (88)</td></tr><tr data-equipo data-nombre="Tableta" data-estado="normal" data-plataforma="android"><td>Tableta</td><td>Android 13</td><td class="num">9 %</td><td class="num">30 %</td><td class="num">35 %</td><td class="num">36 °C</td><td class="celda-ok">Sin riesgo (95)</td></tr></tbody>
+    </table></div>
+  </section>
+<details class="info"><summary>¿Qué estoy viendo en esta pantalla?</summary><p>Cada tarjeta es un equipo. El color del anillo indica su estado: verde de 70 a 100, ámbar de 50 a 69 y rojo por debajo de 50. Las barras muestran el uso actual de <a href="guia.html#glosario">CPU y memoria RAM</a>. Use los filtros para ver solo los equipos en riesgo o los de una plataforma.</p></details>
+  <footer class="pie">
+    <p>SENTINEL · Monitoreo preventivo de hardware · Prototipo funcional para Diseño de aplicaciones web, Corporación Universitaria Iberoamericana, 2026.</p>
+    <p>Alejandro Esteban Ramírez Méndez y Sol Stheffanny Ramírez Arias. Los datos que se muestran son de demostración.</p>
+  </footer>
+</main>
+<div class="aviso" id="aviso" role="status" aria-live="polite"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span></span></div>
+<script src="js/app.js"></script>
+</body>
+</html>

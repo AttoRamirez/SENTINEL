@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alertas · SENTINEL</title>
+<meta name="description" content="Alertas de los equipos ordenadas por severidad, con recomendación para cada una.">
+<meta name="theme-color" content="#0B1020">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<aside class="lateral" id="menu-lateral" aria-label="Menú principal">
+  <a class="marca" href="index.html"><span class="marca-logo"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20 5.5v6.5c0 4.8-3.4 8.3-8 9.5-4.6-1.2-8-4.7-8-9.5V5.5Z"/></svg></span>SENTINEL</a>
+  <nav><ul class="menu">
+    <li><a href="index.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span>Panel</span></a></li><li><a href="equipos.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></svg><span>Equipos</span></a></li><li><a href="diagnostico.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4.5l2.5-7 4.5 14 3-7H22"/></svg><span>Diagnóstico</span></a></li><li><a href="alertas.html" aria-current="page"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2Z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg><span>Alertas</span><span class="contador" aria-label="alertas pendientes">6</span></a></li><li><a href="reportes.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8.5 17v-4M12 17V8M15.5 17v-6"/></svg><span>Reportes</span></a></li><li><a href="agentes.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 2v4M14.5 2v4M9.5 18v4M14.5 18v4M2 9.5h4M2 14.5h4M18 9.5h4M18 14.5h4"/></svg><span>Agentes</span></a></li><li><a href="ajustes.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h2.6M10.4 6H21M3 12h10.6M18.4 12H21M3 18h4.6M12.4 18H21"/><circle cx="8" cy="6" r="2.4"/><circle cx="16" cy="12" r="2.4"/><circle cx="10" cy="18" r="2.4"/></svg><span>Ajustes</span></a></li><li><a href="guia.html"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5Z"/><path d="M4 21.5A2.5 2.5 0 0 1 6.5 19H20v3H6.5"/></svg><span>Guía</span></a></li>
+  </ul></nav>
+  <a class="boton-video" href="guia.html#video"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.5v7l6-3.5Z" fill="currentColor"/></svg>Video del proyecto</a>
+  <div class="estado-agentes"><span class="indicador"></span><div><strong>7 de 8 agentes</strong><span>en línea</span></div></div>
+</aside>
+<div class="velo"></div>
+<main class="principal" id="contenido">
+  <header class="cabecera">
+    <button class="boton-icono boton-menu" type="button" aria-label="Abrir menú" aria-controls="menu-lateral" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <div><h1>Alertas</h1><p class="subtitulo">Lo que necesita atención, de lo más grave a lo menos grave</p></div>
+    <div class="cabecera-acciones">
+      <a class="boton-icono" href="alertas.html" aria-label="Ver alertas pendientes"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.5h12l-1.6-2.4V10a4.4 4.4 0 0 0-8.8 0v4.1Z"/><path d="M10 20h4"/></svg><span class="punto"></span></a>
+      <a class="avatar" href="ajustes.html" aria-label="Perfil y ajustes">AR</a>
+    </div>
+  </header>
+
+  <div class="chips filtros-alertas" role="group" aria-label="Filtrar por severidad">
+    <button class="chip" type="button" data-nivel="todas" aria-pressed="true">Todas (6)</button>
+    <button class="chip" type="button" data-nivel="critico" aria-pressed="false">Críticas (2)</button>
+    <button class="chip" type="button" data-nivel="advertencia" aria-pressed="false">Advertencias (3)</button>
+    <button class="chip" type="button" data-nivel="informativo" aria-pressed="false">Informativas (1)</button>
+  </div>
+  <section class="rejilla r-ancho">
+    <ul class="lista-alertas" aria-label="Lista de alertas"><li><button class="alerta c-crit" type="button" data-alerta="disco" aria-pressed="false"><span class="ico-caja"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2Z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg></span><span><b>Disco al 88 %</b><small>Portátil Lenovo · hace 5 min</small></span><span class="flecha"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></button></li><li><button class="alerta c-crit" type="button" data-alerta="sectores" aria-pressed="false"><span class="ico-caja"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2Z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg></span><span><b>5 sectores dañados</b><small>Portátil Lenovo · hace 20 min</small></span><span class="flecha"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></button></li><li><button class="alerta c-warn" type="button" data-alerta="temperatura" aria-pressed="false"><span class="ico-caja"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2Z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg></span><span><b>Temperatura de 78 °C</b><small>PC Escritorio · hace 1 h</small></span><span class="flecha"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></button></li><li><button class="alerta c-warn" type="button" data-alerta="ram" aria-pressed="false"><span class="ico-caja"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2Z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg></span><span><b>RAM al 91 %</b><small>Servidor NAS · hace 2 h</small></span><span class="flecha"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></button></li><li><button class="alerta c-warn" type="button" data-alerta="bateria" aria-pressed="false"><span class="ico-caja"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2Z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg></span><span><b>Batería con 412 ciclos</b><small>Portátil Lenovo · ayer</small></span><span class="flecha"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></button></li><li><button class="alerta c-acc2" type="button" data-alerta="conexion" aria-pressed="false"><span class="ico-caja"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2Z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg></span><span><b>Agente sin conexión</b><small>Tableta · ayer</small></span><span class="flecha"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></button></li></ul>
+    <div class="tarjeta detalle c-crit" id="detalle-alerta" aria-live="polite">
+      <div class="icono-grande"><svg class="ico ico-xl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 22 20H2Z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg></div>
+      <h2>Disco al 88 %</h2>
+      <p class="equipo-nombre">Portátil Lenovo</p>
+      <div class="barras-7" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="barras-nota">Comportamiento en los últimos 7 días</p>
+      <div class="recomendacion"><small>Recomendación</small><p></p></div>
+      <button class="boton bloque" id="atender" type="button">Marcar como atendida</button>
+      <a class="boton secundario bloque" href="diagnostico.html">Ver diagnóstico del equipo</a>
+    </div>
+  </section>
+  <p class="acciones-pie"><button class="boton secundario" id="reiniciar-alertas" type="button">Volver a dejar todas pendientes</button></p>
+<details class="info"><summary>¿Qué estoy viendo en esta pantalla?</summary><p>Una alerta aparece cuando un valor pasa el <a href="guia.html#glosario">umbral</a> configurado en Ajustes. La barra de color a la izquierda indica la severidad: rojo para críticas, ámbar para advertencias y violeta para avisos informativos. Al marcar una alerta como atendida, el contador del menú baja y el cambio queda guardado en este navegador.</p></details>
+  <footer class="pie">
+    <p>SENTINEL · Monitoreo preventivo de hardware · Prototipo funcional para Diseño de aplicaciones web, Corporación Universitaria Iberoamericana, 2026.</p>
+    <p>Alejandro Esteban Ramírez Méndez y Sol Stheffanny Ramírez Arias. Los datos que se muestran son de demostración.</p>
+  </footer>
+</main>
+<div class="aviso" id="aviso" role="status" aria-live="polite"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span></span></div>
+<script src="js/app.js"></script>
+</body>
+</html>
