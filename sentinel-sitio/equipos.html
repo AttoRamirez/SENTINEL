@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/estilos.css">
-<script src="js/tema.js"></script>
+<link rel="stylesheet" href="css/estilos.css?v=2">
+<script src="js/tema.js?v=2"></script>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -47,49 +47,49 @@
   </div>
   <p class="nota-filtro">Mostrando <span id="resultado-filtro">8 equipos</span>. Toque una tarjeta para ver su diagnóstico.</p>
   <section class="rejilla r-4 r-equipos" aria-label="Tarjetas de equipos">
-    <a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="Portátil Lenovo" data-estado="critico" data-plataforma="windows">
+    <a class="tarjeta equipo" href="diagnostico.html?equipo=lenovo" data-equipo data-nombre="Portátil Lenovo" data-estado="critico" data-plataforma="windows">
       <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="3" y="13" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="13" width="8" height="8" rx="1" fill="currentColor"/></svg></span><span class="luz" style="color:var(--crit)" title="Riesgo urgente"></span>
       <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--crit)" stroke-dasharray="345.6" stroke-dashoffset="203.9" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>41</b></div></div>
       <h3>Portátil Lenovo</h3><p>Windows 11</p>
       <div class="uso"><div><span>CPU <b>34 %</b></span><div class="barra"><i style="width:34%;background:var(--acc)"></i></div></div>
       <div><span>RAM <b>61 %</b></span><div class="barra"><i style="width:61%;background:var(--acc2)"></i></div></div></div>
-    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="PC Escritorio" data-estado="advertencia" data-plataforma="windows">
+    </a><a class="tarjeta equipo" href="diagnostico.html?equipo=escritorio" data-equipo data-nombre="PC Escritorio" data-estado="advertencia" data-plataforma="windows">
       <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="3" y="13" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="13" width="8" height="8" rx="1" fill="currentColor"/></svg></span><span class="luz" style="color:var(--warn)" title="En riesgo"></span>
       <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--warn)" stroke-dasharray="345.6" stroke-dashoffset="127.9" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>63</b></div></div>
       <h3>PC Escritorio</h3><p>Windows 10</p>
       <div class="uso"><div><span>CPU <b>72 %</b></span><div class="barra"><i style="width:72%;background:var(--acc)"></i></div></div>
       <div><span>RAM <b>58 %</b></span><div class="barra"><i style="width:58%;background:var(--acc2)"></i></div></div></div>
-    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="Servidor NAS" data-estado="advertencia" data-plataforma="linux">
+    </a><a class="tarjeta equipo" href="diagnostico.html?equipo=nas" data-equipo data-nombre="Servidor NAS" data-estado="advertencia" data-plataforma="linux">
       <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><path d="m7 9 3.5 3L7 15M12.5 15H17"/></svg></span><span class="luz" style="color:var(--warn)" title="En riesgo"></span>
       <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--warn)" stroke-dasharray="345.6" stroke-dashoffset="110.6" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>68</b></div></div>
       <h3>Servidor NAS</h3><p>Ubuntu Server 24.04</p>
       <div class="uso"><div><span>CPU <b>45 %</b></span><div class="barra"><i style="width:45%;background:var(--acc)"></i></div></div>
       <div><span>RAM <b>91 %</b></span><div class="barra"><i style="width:91%;background:var(--acc2)"></i></div></div></div>
-    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="Portátil HP" data-estado="normal" data-plataforma="windows">
+    </a><a class="tarjeta equipo" href="diagnostico.html?equipo=hp" data-equipo data-nombre="Portátil HP" data-estado="normal" data-plataforma="windows">
       <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="3" y="13" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="13" width="8" height="8" rx="1" fill="currentColor"/></svg></span><span class="luz" style="color:var(--ok)" title="Sin riesgo"></span>
       <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--ok)" stroke-dasharray="345.6" stroke-dashoffset="20.7" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>94</b></div></div>
       <h3>Portátil HP</h3><p>Windows 11</p>
       <div class="uso"><div><span>CPU <b>18 %</b></span><div class="barra"><i style="width:18%;background:var(--acc)"></i></div></div>
       <div><span>RAM <b>40 %</b></span><div class="barra"><i style="width:40%;background:var(--acc2)"></i></div></div></div>
-    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="Móvil Android" data-estado="normal" data-plataforma="android">
+    </a><a class="tarjeta equipo" href="diagnostico.html?equipo=movil" data-equipo data-nombre="Móvil Android" data-estado="normal" data-plataforma="android">
       <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18.5h4"/></svg></span><span class="luz" style="color:var(--ok)" title="Sin riesgo"></span>
       <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--ok)" stroke-dasharray="345.6" stroke-dashoffset="10.4" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>97</b></div></div>
       <h3>Móvil Android</h3><p>Android 14</p>
       <div class="uso"><div><span>CPU <b>12 %</b></span><div class="barra"><i style="width:12%;background:var(--acc)"></i></div></div>
       <div><span>RAM <b>35 %</b></span><div class="barra"><i style="width:35%;background:var(--acc2)"></i></div></div></div>
-    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="PC Recepción" data-estado="normal" data-plataforma="windows">
+    </a><a class="tarjeta equipo" href="diagnostico.html?equipo=recepcion" data-equipo data-nombre="PC Recepción" data-estado="normal" data-plataforma="windows">
       <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="3" width="8" height="8" rx="1" fill="currentColor"/><rect x="3" y="13" width="8" height="8" rx="1" fill="currentColor"/><rect x="13" y="13" width="8" height="8" rx="1" fill="currentColor"/></svg></span><span class="luz" style="color:var(--ok)" title="Sin riesgo"></span>
       <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--ok)" stroke-dasharray="345.6" stroke-dashoffset="34.6" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>90</b></div></div>
       <h3>PC Recepción</h3><p>Windows 11</p>
       <div class="uso"><div><span>CPU <b>25 %</b></span><div class="barra"><i style="width:25%;background:var(--acc)"></i></div></div>
       <div><span>RAM <b>48 %</b></span><div class="barra"><i style="width:48%;background:var(--acc2)"></i></div></div></div>
-    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="Servidor Web" data-estado="normal" data-plataforma="linux">
+    </a><a class="tarjeta equipo" href="diagnostico.html?equipo=web" data-equipo data-nombre="Servidor Web" data-estado="normal" data-plataforma="linux">
       <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="17" rx="3"/><path d="m7 9 3.5 3L7 15M12.5 15H17"/></svg></span><span class="luz" style="color:var(--ok)" title="Sin riesgo"></span>
       <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--ok)" stroke-dasharray="345.6" stroke-dashoffset="41.5" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>88</b></div></div>
       <h3>Servidor Web</h3><p>Debian 12</p>
       <div class="uso"><div><span>CPU <b>38 %</b></span><div class="barra"><i style="width:38%;background:var(--acc)"></i></div></div>
       <div><span>RAM <b>52 %</b></span><div class="barra"><i style="width:52%;background:var(--acc2)"></i></div></div></div>
-    </a><a class="tarjeta equipo" href="diagnostico.html" data-equipo data-nombre="Tableta" data-estado="normal" data-plataforma="android">
+    </a><a class="tarjeta equipo" href="diagnostico.html?equipo=tableta" data-equipo data-nombre="Tableta" data-estado="normal" data-plataforma="android">
       <span class="plataforma"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18.5h4"/></svg></span><span class="luz" style="color:var(--ok)" title="Sin riesgo"></span>
       <div class="anillo" style="--tam:120px"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="pista" cx="60.0" cy="60.0" r="55.0" stroke-width="10"/><circle class="valor" cx="60.0" cy="60.0" r="55.0" stroke-width="10" stroke="var(--ok)" stroke-dasharray="345.6" stroke-dashoffset="17.3" style="--c:345.6" transform="rotate(-90 60.0 60.0)"/></svg><div class="centro"><b class='l'>95</b></div></div>
       <h3>Tableta</h3><p>Android 13 · sin conexión</p>
@@ -122,6 +122,6 @@
   </footer>
 </main>
 <div class="aviso" id="aviso" role="status" aria-live="polite"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span></span></div>
-<script src="js/app.js"></script>
+<script src="js/app.js?v=2"></script>
 </body>
 </html>

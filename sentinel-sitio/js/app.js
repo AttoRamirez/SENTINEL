@@ -36,6 +36,19 @@
 
   // Sonidos generados con Web Audio, sin archivos que descargar.
   // Cada nota: [frecuencia, duración en s, forma de onda, frecuencia final opcional].
+  // Copia texto al portapapeles y avisa en pantalla y al lector de pantalla.
+  async function copiarTexto(texto, mensaje, siFalla) {
+    try {
+      await navigator.clipboard.writeText(texto);
+      sonar("copiar");
+      avisar(mensaje);
+    } catch {
+      // file:// y algunos navegadores bloquean el portapapeles.
+      sonar("pendiente");
+      avisar(siFalla);
+    }
+  }
+
   const SONIDOS = {
     tecla: [[1200, 0.04, "triangle"]],
     critico: [[440, 0.12, "square"], [330, 0.2, "square"]],
@@ -124,12 +137,12 @@
   });
 
   const ALERTAS = {
-    disco: { titulo: "Disco al 88 %", equipo: "Portátil Lenovo", nivel: "critico", historial: [52, 58, 61, 67, 74, 81, 88], recomendacion: "Libere espacio o cambie el disco. Por encima del 90 % el sistema se vuelve lento y puede fallar al actualizarse." },
-    sectores: { titulo: "5 sectores dañados", equipo: "Portátil Lenovo", nivel: "critico", historial: [0, 0, 1, 1, 3, 4, 5], recomendacion: "Haga una copia de seguridad hoy. Los sectores dañados suelen aumentar y anuncian el fallo del disco." },
-    temperatura: { titulo: "Temperatura de 78 °C", equipo: "PC Escritorio", nivel: "advertencia", historial: [60, 62, 66, 70, 72, 75, 78], recomendacion: "Limpie los ventiladores y revise que las rejillas no estén tapadas. El umbral configurado es 75 °C." },
-    ram: { titulo: "RAM al 91 %", equipo: "Servidor NAS", nivel: "advertencia", historial: [70, 74, 78, 80, 85, 88, 91], recomendacion: "Cierre servicios que no use o amplíe la memoria. Con la RAM llena el equipo empieza a usar el disco como memoria." },
-    bateria: { titulo: "Batería con 412 ciclos", equipo: "Portátil Lenovo", nivel: "advertencia", historial: [380, 386, 392, 398, 403, 408, 412], recomendacion: "La batería conserva el 72 % de su capacidad. Evite dejarla al 100 % conectada todo el día." },
-    conexion: { titulo: "Agente sin conexión", equipo: "Tableta", nivel: "informativo", historial: [1, 1, 1, 1, 1, 1, 0], recomendacion: "La tableta no reporta datos desde ayer. Verifique que tenga internet y que el agente siga instalado." }
+    disco: { titulo: "Disco al 88 %", equipo: "Portátil Lenovo", equipoId: "lenovo", nivel: "critico", historial: [52, 58, 61, 67, 74, 81, 88], recomendacion: "Libere espacio o cambie el disco. Por encima del 90 % el sistema se vuelve lento y puede fallar al actualizarse." },
+    sectores: { titulo: "5 sectores dañados", equipo: "Portátil Lenovo", equipoId: "lenovo", nivel: "critico", historial: [0, 0, 1, 1, 3, 4, 5], recomendacion: "Haga una copia de seguridad hoy. Los sectores dañados suelen aumentar y anuncian el fallo del disco." },
+    temperatura: { titulo: "Temperatura de 78 °C", equipo: "PC Escritorio", equipoId: "escritorio", nivel: "advertencia", historial: [60, 62, 66, 70, 72, 75, 78], recomendacion: "Limpie los ventiladores y revise que las rejillas no estén tapadas. El umbral configurado es 75 °C." },
+    ram: { titulo: "RAM al 91 %", equipo: "Servidor NAS", equipoId: "nas", nivel: "advertencia", historial: [70, 74, 78, 80, 85, 88, 91], recomendacion: "Cierre servicios que no use o amplíe la memoria. Con la RAM llena el equipo empieza a usar el disco como memoria." },
+    bateria: { titulo: "Batería con 412 ciclos", equipo: "Portátil Lenovo", equipoId: "lenovo", nivel: "advertencia", historial: [380, 386, 392, 398, 403, 408, 412], recomendacion: "La batería conserva el 72 % de su capacidad. Evite dejarla al 100 % conectada todo el día." },
+    conexion: { titulo: "Agente sin conexión", equipo: "Tableta", equipoId: "tableta", nivel: "informativo", historial: [1, 1, 1, 1, 1, 1, 0], recomendacion: "La tableta no reporta datos desde ayer. Verifique que tenga internet y que el agente siga instalado." }
   };
   const COLOR_NIVEL = { critico: "c-crit", advertencia: "c-warn", informativo: "c-acc2" };
 
@@ -210,6 +223,7 @@
       detalle.querySelector("h2").textContent = alerta.titulo;
       detalle.querySelector(".equipo-nombre").textContent = alerta.equipo;
       detalle.querySelector(".recomendacion p").textContent = alerta.recomendacion;
+      document.getElementById("ver-diagnostico").href = `diagnostico.html?equipo=${alerta.equipoId}`;
       const maximo = Math.max(...alerta.historial) || 1;
       detalle.querySelectorAll(".barras-7 i").forEach((barra, i) => {
         barra.style.height = `${Math.max(8, Math.round((alerta.historial[i] / maximo) * 100))}%`;
@@ -236,6 +250,12 @@
       mostrar(actual);
       sonar("exito");
       avisar(`Alerta "${ALERTAS[actual].titulo}" marcada como atendida.`);
+    });
+
+    document.getElementById("copiar-alerta").addEventListener("click", () => {
+      const a = ALERTAS[actual];
+      const texto = `${a.titulo} · ${a.equipo} · nivel ${a.nivel}\nRecomendación: ${a.recomendacion}`;
+      copiarTexto(texto, `Datos de la alerta "${a.titulo}" copiados.`, "No se pudo copiar. Seleccione el texto de la alerta y use Ctrl+C.");
     });
 
     document.getElementById("reiniciar-alertas").addEventListener("click", () => {
@@ -303,17 +323,9 @@
     }, 1000);
     pintarReloj();
 
-    document.getElementById("copiar").addEventListener("click", async () => {
+    document.getElementById("copiar").addEventListener("click", () => {
       const texto = codigo.textContent;
-      try {
-        await navigator.clipboard.writeText(texto);
-        sonar("copiar");
-        avisar(`Código ${texto} copiado.`);
-      } catch {
-        // file:// y algunos navegadores bloquean el portapapeles.
-        sonar("pendiente");
-        avisar(`Copie el código a mano: ${texto}`);
-      }
+      copiarTexto(texto, `Código ${texto} copiado.`, `Copie el código a mano: ${texto}`);
     });
     document.getElementById("generar").addEventListener("click", () => {
       nuevoCodigo();
@@ -383,6 +395,30 @@
     document.getElementById("cerrar-sesion").addEventListener("click", () => {
       sonar("salir");
       avisar("Versión de demostración: no hay una sesión real que cerrar.");
+    });
+  }
+
+  // ---------- Diagnóstico de cada equipo (diagnostico.html?equipo=id) ----------
+  const bloquesDiag = document.querySelectorAll("[data-diag]");
+  if (bloquesDiag.length) {
+    const id = new URLSearchParams(location.search).get("equipo") || "lenovo";
+    const elegido = [...bloquesDiag].find((b) => b.dataset.diag === id);
+    bloquesDiag.forEach((b) => { b.hidden = b !== elegido; });
+    if (elegido) {
+      document.title = `Diagnóstico: ${elegido.dataset.nombre} · SENTINEL`;
+    } else {
+      document.querySelector("[data-diag-error]").hidden = false;
+    }
+    document.querySelectorAll("[data-copiar-ficha]").forEach((boton) => {
+      boton.addEventListener("click", () => {
+        const bloque = boton.closest("[data-diag]");
+        const filas = [...bloque.querySelectorAll("tbody tr")].map((tr) => {
+          const [componente, detalle, estado] = [...tr.cells].map((c) => c.textContent.trim());
+          return `${componente}: ${detalle} (${estado})`;
+        });
+        const texto = [bloque.dataset.nombre, bloque.querySelector(".meta").textContent, ...filas].join("\n");
+        copiarTexto(texto, `Datos de ${bloque.dataset.nombre} copiados.`, "No se pudo copiar. Seleccione la ficha del equipo y use Ctrl+C.");
+      });
     });
   }
 })();
