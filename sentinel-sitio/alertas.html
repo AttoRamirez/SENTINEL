@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Roboto+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/estilos.css">
-<script src="js/tema.js"></script>
+<link rel="stylesheet" href="css/estilos.css?v=2">
+<script src="js/tema.js?v=2"></script>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -50,7 +50,8 @@
       <p class="barras-nota">Comportamiento en los últimos 7 días</p>
       <div class="recomendacion"><small>Recomendación</small><p></p></div>
       <button class="boton bloque" id="atender" type="button">Marcar como atendida</button>
-      <a class="boton secundario bloque" href="diagnostico.html">Ver diagnóstico del equipo</a>
+      <button class="boton secundario bloque" id="copiar-alerta" type="button">Copiar datos de la alerta</button>
+      <a class="boton secundario bloque" id="ver-diagnostico" href="diagnostico.html?equipo=lenovo">Ver diagnóstico del equipo</a>
     </div>
   </section>
   <p class="acciones-pie"><button class="boton secundario" id="reiniciar-alertas" type="button">Volver a dejar todas pendientes</button></p>
@@ -71,6 +72,6 @@
   </footer>
 </main>
 <div class="aviso" id="aviso" role="status" aria-live="polite"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.5 5 5 10-11"/></svg><span></span></div>
-<script src="js/app.js"></script>
+<script src="js/app.js?v=2"></script>
 </body>
 </html>

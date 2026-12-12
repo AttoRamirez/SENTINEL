@@ -509,6 +509,7 @@ figure img { border-radius: 12px; border: 1px solid var(--borde); }
 /* ---------- Ayuda de cada pantalla y enlaces externos (v2) ---------- */
 .ayuda { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 28px; align-items: start; }
 .ayuda .texto { max-width: none; }
+.separado-abajo { margin-bottom: 16px; }
 .figura-sola { display: flex; flex-direction: column; justify-content: center; }
 a.externo { text-decoration: underline; text-underline-offset: 3px; }
 a.externo::after {
